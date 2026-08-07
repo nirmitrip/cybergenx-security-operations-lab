@@ -250,6 +250,28 @@ https://nirmitrip.github.io/NirmitRES.github.io/
 
 ---
 
+---
+
+# 🎥 Project Demonstration
+
+The complete demonstration showcases the end-to-end workflow of the Enterprise Security Operations Lab, including:
+
+- ✅ Infrastructure Validation
+- ✅ Network Reconnaissance
+- ✅ Web Application Enumeration
+- ✅ Attack Simulation
+- ✅ Apache & ModSecurity WAF Validation
+- ✅ Snort & Suricata IDS Detection
+- ✅ Wazuh SIEM Monitoring
+- ✅ Evidence Collection & Security Investigation
+
+## 📺 Watch the Full Demonstration
+
+**Google Drive:**  
+https://drive.google.com/file/d/1MCv4LMPNHJ8mzowQKArdPbwG0REs0HV3/view?usp=sharing
+
+> **Note:** The demonstration video is hosted on Google Drive because it exceeds GitHub's 100 MB file size limit.
+
 ## ⭐ Acknowledgements
 
 This project was designed and implemented as part of the **CyberGenX Cybersecurity Internship**, combining enterprise-inspired defensive security concepts with practical hands-on implementation across offensive security testing, web application protection, intrusion detection and SIEM monitoring.
