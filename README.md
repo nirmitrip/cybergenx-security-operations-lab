@@ -250,8 +250,6 @@ https://nirmitrip.github.io/NirmitRES.github.io/
 
 ---
 
----
-
 # 🎥 Project Demonstration
 
 The complete demonstration showcases the end-to-end workflow of the Enterprise Security Operations Lab, including:
