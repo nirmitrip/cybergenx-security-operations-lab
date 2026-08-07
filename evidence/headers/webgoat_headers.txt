@@ -1,0 +1,4 @@
+HTTP/1.1 302 
+Location: http://192.168.138.130:8087/WebGoat/
+Date: Thu, 11 Jun 2026 09:28:39 GMT
+

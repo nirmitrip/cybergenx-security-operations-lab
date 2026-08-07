@@ -1,0 +1,12 @@
+HTTP/1.1 302 Found
+Date: Thu, 11 Jun 2026 09:28:17 GMT
+Server: WSGIServer/0.2 CPython/3.10.4
+Content-Type: text/html; charset=utf-8
+Location: /login/
+X-Frame-Options: DENY
+Content-Length: 0
+Vary: Cookie
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Cross-Origin-Opener-Policy: same-origin
+

@@ -1,0 +1,192 @@
+# Nmap 7.99 scan initiated Tue Jun  9 00:06:55 2026 as: /usr/lib/nmap/nmap --privileged -sV -A -oN /home/nirmitrip_/lab-results/nmap/final_nmap.txt 192.168.138.130
+Nmap scan report for demo.testfire.net (192.168.138.130)
+Host is up (0.030s latency).
+Not shown: 990 closed tcp ports (reset)
+PORT     STATE SERVICE VERSION
+22/tcp   open  ssh     OpenSSH 9.6p1 Ubuntu 3ubuntu13.16 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   256 8b:e4:71:3d:77:c9:63:2e:0f:e3:36:c8:de:36:f4:e8 (ECDSA)
+|_  256 13:54:d0:9e:ff:68:d6:b2:56:38:50:76:b9:5a:c6:77 (ED25519)
+80/tcp   open  http    Apache Tomcat/Coyote JSP engine 1.1
+|_http-title: 403 Forbidden
+|_http-server-header: Apache-Coyote/1.1
+3000/tcp open  ppp?
+| fingerprint-strings: 
+|   GetRequest: 
+|     HTTP/1.1 200 OK
+|     Access-Control-Allow-Origin: *
+|     X-Content-Type-Options: nosniff
+|     X-Frame-Options: SAMEORIGIN
+|     Feature-Policy: payment 'self'
+|     X-Recruiting: /#/jobs
+|     Accept-Ranges: bytes
+|     Cache-Control: public, max-age=0
+|     Last-Modified: Mon, 08 Jun 2026 17:56:02 GMT
+|     ETag: W/"124fa-19ea8609450"
+|     Content-Type: text/html; charset=UTF-8
+|     Content-Length: 75002
+|     Vary: Accept-Encoding
+|     Date: Mon, 08 Jun 2026 18:37:10 GMT
+|     Connection: close
+|     <!--
+|     Copyright (c) 2014-2026 Bjoern Kimminich & the OWASP Juice Shop contributors.
+|     SPDX-License-Identifier: MIT
+|     <!doctype html>
+|     <html lang="en" data-beasties-container>
+|     <head>
+|     <meta charset="utf-8">
+|     <title>OWASP Juice Shop</title>
+|     <meta name="description" content="Probably the most modern and sophisticated insecure web application">
+|     <meta name="viewport" content="width=device-width, initial-scale=1">
+|     <link id="favicon" rel="icon"
+|   HTTPOptions, RTSPRequest: 
+|     HTTP/1.1 204 No Content
+|     Access-Control-Allow-Origin: *
+|     Access-Control-Allow-Methods: GET,HEAD,PUT,PATCH,POST,DELETE
+|     Vary: Access-Control-Request-Headers
+|     Content-Length: 0
+|     Date: Mon, 08 Jun 2026 18:37:13 GMT
+|     Connection: close
+|   Help, NCP: 
+|     HTTP/1.1 400 Bad Request
+|_    Connection: close
+8080/tcp open  http    Apache httpd 2.4.58
+|_http-title: 403 Forbidden
+|_http-server-header: Apache/2.4.58 (Ubuntu)
+| http-open-proxy: Potentially OPEN proxy.
+|_Methods supported: GET HEAD
+8081/tcp open  http    Apache httpd 2.4.7
+| http-title: Site doesn't have a title (text/html).
+|_Requested resource was login.php
+|_http-server-header: Apache/2.4.7 (Ubuntu)
+| http-robots.txt: 5 disallowed entries 
+|_/ /admin/ /documents/ /images/ /passwords/
+8082/tcp open  http    Apache httpd 2.4.7
+| http-git: 
+|   192.168.138.130:8082/.git/
+|     Git repository found!
+|     Repository description: Unnamed repository; edit this file 'description' to name the...
+|     Remotes:
+|_      https://github.com/fermayo/hello-world-lamp.git
+|_http-server-header: Apache/2.4.7 (Ubuntu)
+| http-cookie-flags: 
+|   /: 
+|     PHPSESSID: 
+|_      httponly flag not set
+| http-robots.txt: 8 disallowed entries 
+| passwords/ config.inc classes/ javascript/ 
+|_owasp-esapi-php/ documentation/ phpmyadmin/ includes/
+| http-title: Database Offline
+|_Requested resource was database-offline.php
+8083/tcp open  http    Apache httpd 2.4.7 ((Ubuntu))
+| http-git: 
+|   192.168.138.130:8083/.git/
+|     Git repository found!
+|     Repository description: Unnamed repository; edit this file 'description' to name the...
+|     Remotes:
+|_      https://github.com/Audi-1/sqli-labs
+|_http-generator: FreeMind-XSL Stylesheet (see: http://freemind-xsl.dev.slash-me.net/ for details)
+|_http-title: SQL Injections
+|_http-server-header: Apache/2.4.7 (Ubuntu)
+8084/tcp open  websnp?
+| fingerprint-strings: 
+|   DNSStatusRequestTCP, DNSVersionBindReqTCP, Help, Kerberos, LANDesk-RC, LDAPBindReq, LDAPSearchReq, LPDString, RPCCheck, SIPOptions, SMBProgNeg, SSLSessionReq, TLSSessionReq, TerminalServer, TerminalServerCookie, X11Probe: 
+|     HTTP/1.1 400 Bad Request
+|     Connection: close
+|   HTTPOptions: 
+|     HTTP/1.1 204 No Content
+|     Access-Control-Allow-Origin: *
+|     Access-Control-Allow-Methods: GET,HEAD,PUT,PATCH,POST,DELETE
+|     Vary: Access-Control-Request-Headers
+|     Content-Length: 0
+|     Date: Mon, 08 Jun 2026 18:37:17 GMT
+|     Connection: close
+|   RTSPRequest: 
+|     HTTP/1.1 204 No Content
+|     Access-Control-Allow-Origin: *
+|     Access-Control-Allow-Methods: GET,HEAD,PUT,PATCH,POST,DELETE
+|     Vary: Access-Control-Request-Headers
+|     Content-Length: 0
+|     Date: Mon, 08 Jun 2026 18:37:18 GMT
+|_    Connection: close
+8086/tcp open  http    WSGIServer 0.2 (Python 3.10.4)
+| http-title: OWASP Pygoat
+|_Requested resource was /login/
+8087/tcp open  http    Apache Tomcat (language: en)
+2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port3000-TCP:V=7.99%I=7%D=6/9%Time=6A270BD6%P=x86_64-pc-linux-gnu%r(Get
+SF:Request,3890,"HTTP/1\.1\x20200\x20OK\r\nAccess-Control-Allow-Origin:\x2
+SF:0\*\r\nX-Content-Type-Options:\x20nosniff\r\nX-Frame-Options:\x20SAMEOR
+SF:IGIN\r\nFeature-Policy:\x20payment\x20'self'\r\nX-Recruiting:\x20/#/job
+SF:s\r\nAccept-Ranges:\x20bytes\r\nCache-Control:\x20public,\x20max-age=0\
+SF:r\nLast-Modified:\x20Mon,\x2008\x20Jun\x202026\x2017:56:02\x20GMT\r\nET
+SF:ag:\x20W/\"124fa-19ea8609450\"\r\nContent-Type:\x20text/html;\x20charse
+SF:t=UTF-8\r\nContent-Length:\x2075002\r\nVary:\x20Accept-Encoding\r\nDate
+SF::\x20Mon,\x2008\x20Jun\x202026\x2018:37:10\x20GMT\r\nConnection:\x20clo
+SF:se\r\n\r\n<!--\n\x20\x20~\x20Copyright\x20\(c\)\x202014-2026\x20Bjoern\
+SF:x20Kimminich\x20&\x20the\x20OWASP\x20Juice\x20Shop\x20contributors\.\n\
+SF:x20\x20~\x20SPDX-License-Identifier:\x20MIT\n\x20\x20-->\n\n<!doctype\x
+SF:20html>\n<html\x20lang=\"en\"\x20data-beasties-container>\n<head>\n\x20
+SF:\x20<meta\x20charset=\"utf-8\">\n\x20\x20<title>OWASP\x20Juice\x20Shop<
+SF:/title>\n\x20\x20<meta\x20name=\"description\"\x20content=\"Probably\x2
+SF:0the\x20most\x20modern\x20and\x20sophisticated\x20insecure\x20web\x20ap
+SF:plication\">\n\x20\x20<meta\x20name=\"viewport\"\x20content=\"width=dev
+SF:ice-width,\x20initial-scale=1\">\n\x20\x20<link\x20id=\"favicon\"\x20re
+SF:l=\"icon\"\x20")%r(Help,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConne
+SF:ction:\x20close\r\n\r\n")%r(NCP,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\
+SF:r\nConnection:\x20close\r\n\r\n")%r(HTTPOptions,EA,"HTTP/1\.1\x20204\x2
+SF:0No\x20Content\r\nAccess-Control-Allow-Origin:\x20\*\r\nAccess-Control-
+SF:Allow-Methods:\x20GET,HEAD,PUT,PATCH,POST,DELETE\r\nVary:\x20Access-Con
+SF:trol-Request-Headers\r\nContent-Length:\x200\r\nDate:\x20Mon,\x2008\x20
+SF:Jun\x202026\x2018:37:13\x20GMT\r\nConnection:\x20close\r\n\r\n")%r(RTSP
+SF:Request,EA,"HTTP/1\.1\x20204\x20No\x20Content\r\nAccess-Control-Allow-O
+SF:rigin:\x20\*\r\nAccess-Control-Allow-Methods:\x20GET,HEAD,PUT,PATCH,POS
+SF:T,DELETE\r\nVary:\x20Access-Control-Request-Headers\r\nContent-Length:\
+SF:x200\r\nDate:\x20Mon,\x2008\x20Jun\x202026\x2018:37:13\x20GMT\r\nConnec
+SF:tion:\x20close\r\n\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port8084-TCP:V=7.99%I=7%D=6/9%Time=6A270BDD%P=x86_64-pc-linux-gnu%r(HTT
+SF:POptions,EA,"HTTP/1\.1\x20204\x20No\x20Content\r\nAccess-Control-Allow-
+SF:Origin:\x20\*\r\nAccess-Control-Allow-Methods:\x20GET,HEAD,PUT,PATCH,PO
+SF:ST,DELETE\r\nVary:\x20Access-Control-Request-Headers\r\nContent-Length:
+SF:\x200\r\nDate:\x20Mon,\x2008\x20Jun\x202026\x2018:37:17\x20GMT\r\nConne
+SF:ction:\x20close\r\n\r\n")%r(RTSPRequest,EA,"HTTP/1\.1\x20204\x20No\x20C
+SF:ontent\r\nAccess-Control-Allow-Origin:\x20\*\r\nAccess-Control-Allow-Me
+SF:thods:\x20GET,HEAD,PUT,PATCH,POST,DELETE\r\nVary:\x20Access-Control-Req
+SF:uest-Headers\r\nContent-Length:\x200\r\nDate:\x20Mon,\x2008\x20Jun\x202
+SF:026\x2018:37:18\x20GMT\r\nConnection:\x20close\r\n\r\n")%r(RPCCheck,2F,
+SF:"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n")%r
+SF:(DNSVersionBindReqTCP,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnect
+SF:ion:\x20close\r\n\r\n")%r(DNSStatusRequestTCP,2F,"HTTP/1\.1\x20400\x20B
+SF:ad\x20Request\r\nConnection:\x20close\r\n\r\n")%r(Help,2F,"HTTP/1\.1\x2
+SF:0400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n")%r(SSLSessionRe
+SF:q,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\
+SF:n")%r(TerminalServerCookie,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nCo
+SF:nnection:\x20close\r\n\r\n")%r(TLSSessionReq,2F,"HTTP/1\.1\x20400\x20Ba
+SF:d\x20Request\r\nConnection:\x20close\r\n\r\n")%r(Kerberos,2F,"HTTP/1\.1
+SF:\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n")%r(SMBProgNe
+SF:g,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\
+SF:n")%r(X11Probe,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x2
+SF:0close\r\n\r\n")%r(LPDString,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\n
+SF:Connection:\x20close\r\n\r\n")%r(LDAPSearchReq,2F,"HTTP/1\.1\x20400\x20
+SF:Bad\x20Request\r\nConnection:\x20close\r\n\r\n")%r(LDAPBindReq,2F,"HTTP
+SF:/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n")%r(SIPO
+SF:ptions,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r
+SF:\n\r\n")%r(LANDesk-RC,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnect
+SF:ion:\x20close\r\n\r\n")%r(TerminalServer,2F,"HTTP/1\.1\x20400\x20Bad\x2
+SF:0Request\r\nConnection:\x20close\r\n\r\n");
+MAC Address: 00:0C:29:62:FB:03 (VMware)
+Device type: general purpose
+Running: Linux 4.X|5.X
+OS CPE: cpe:/o:linux:linux_kernel:4 cpe:/o:linux:linux_kernel:5
+OS details: Linux 4.15 - 5.19
+Network Distance: 1 hop
+Service Info: Hosts: ubuntu-lab, localhost; OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+TRACEROUTE
+HOP RTT      ADDRESS
+1   29.74 ms demo.testfire.net (192.168.138.130)
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Jun  9 00:08:38 2026 -- 1 IP address (1 host up) scanned in 103.15 seconds

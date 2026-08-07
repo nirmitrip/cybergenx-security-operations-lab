@@ -1,0 +1,226 @@
+# Nmap 7.99 scan initiated Mon Jun  8 13:17:37 2026 as: /usr/lib/nmap/nmap --privileged -sV -sC -oA /home/nirmitrip_/lab-results/phase1_nmap 192.168.138.130
+Nmap scan report for demo.testfire.net (192.168.138.130)
+Host is up (0.017s latency).
+Not shown: 990 closed tcp ports (reset)
+PORT     STATE SERVICE VERSION
+22/tcp   open  ssh     OpenSSH 9.6p1 Ubuntu 3ubuntu13.16 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   256 8b:e4:71:3d:77:c9:63:2e:0f:e3:36:c8:de:36:f4:e8 (ECDSA)
+|_  256 13:54:d0:9e:ff:68:d6:b2:56:38:50:76:b9:5a:c6:77 (ED25519)
+80/tcp   open  http    Apache Tomcat/Coyote JSP engine 1.1
+|_http-title: 403 Forbidden
+|_http-server-header: Apache-Coyote/1.1
+3000/tcp open  ppp?
+| fingerprint-strings: 
+|   GetRequest: 
+|     HTTP/1.1 200 OK
+|     Access-Control-Allow-Origin: *
+|     X-Content-Type-Options: nosniff
+|     X-Frame-Options: SAMEORIGIN
+|     Feature-Policy: payment 'self'
+|     X-Recruiting: /#/jobs
+|     Accept-Ranges: bytes
+|     Cache-Control: public, max-age=0
+|     Last-Modified: Mon, 08 Jun 2026 07:33:13 GMT
+|     ETag: W/"124fa-19ea626621e"
+|     Content-Type: text/html; charset=UTF-8
+|     Content-Length: 75002
+|     Vary: Accept-Encoding
+|     Date: Mon, 08 Jun 2026 07:47:48 GMT
+|     Connection: close
+|     <!--
+|     Copyright (c) 2014-2026 Bjoern Kimminich & the OWASP Juice Shop contributors.
+|     SPDX-License-Identifier: MIT
+|     <!doctype html>
+|     <html lang="en" data-beasties-container>
+|     <head>
+|     <meta charset="utf-8">
+|     <title>OWASP Juice Shop</title>
+|     <meta name="description" content="Probably the most modern and sophisticated insecure web application">
+|     <meta name="viewport" content="width=device-width, initial-scale=1">
+|     <link id="favicon" rel="icon"
+|   HTTPOptions, RTSPRequest: 
+|     HTTP/1.1 204 No Content
+|     Access-Control-Allow-Origin: *
+|     Access-Control-Allow-Methods: GET,HEAD,PUT,PATCH,POST,DELETE
+|     Vary: Access-Control-Request-Headers
+|     Content-Length: 0
+|     Date: Mon, 08 Jun 2026 07:47:48 GMT
+|     Connection: close
+|   Help, NCP: 
+|     HTTP/1.1 400 Bad Request
+|_    Connection: close
+8080/tcp open  http    Apache httpd 2.4.58
+| http-open-proxy: Potentially OPEN proxy.
+|_Methods supported: GET HEAD
+|_http-title: 403 Forbidden
+|_http-server-header: Apache/2.4.58 (Ubuntu)
+8081/tcp open  http    Apache httpd 2.4.7 ((Ubuntu))
+|_http-server-header: Apache/2.4.7 (Ubuntu)
+| http-title: Site doesn't have a title (text/html).
+|_Requested resource was login.php
+| http-robots.txt: 5 disallowed entries 
+|_/ /admin/ /documents/ /images/ /passwords/
+8082/tcp open  http    Apache httpd 2.4.7 ((Ubuntu))
+| http-git: 
+|   192.168.138.130:8082/.git/
+|     Git repository found!
+|     Repository description: Unnamed repository; edit this file 'description' to name the...
+|     Remotes:
+|_      https://github.com/fermayo/hello-world-lamp.git
+| http-robots.txt: 8 disallowed entries 
+| passwords/ config.inc classes/ javascript/ 
+|_owasp-esapi-php/ documentation/ phpmyadmin/ includes/
+| http-cookie-flags: 
+|   /: 
+|     PHPSESSID: 
+|_      httponly flag not set
+|_http-server-header: Apache/2.4.7 (Ubuntu)
+| http-title: Database Offline
+|_Requested resource was database-offline.php
+8083/tcp open  http    Apache httpd 2.4.7 ((Ubuntu))
+|_http-title: SQL Injections
+|_http-server-header: Apache/2.4.7 (Ubuntu)
+|_http-generator: FreeMind-XSL Stylesheet (see: http://freemind-xsl.dev.slash-me.net/ for details)
+| http-git: 
+|   192.168.138.130:8083/.git/
+|     Git repository found!
+|     Repository description: Unnamed repository; edit this file 'description' to name the...
+|     Remotes:
+|_      https://github.com/Audi-1/sqli-labs
+8084/tcp open  websnp?
+| fingerprint-strings: 
+|   FourOhFourRequest: 
+|     HTTP/1.1 200 OK
+|     Access-Control-Allow-Origin: *
+|     X-Content-Type-Options: nosniff
+|     X-Frame-Options: SAMEORIGIN
+|     Feature-Policy: payment 'self'
+|     X-Recruiting: /#/jobs
+|     Accept-Ranges: bytes
+|     Cache-Control: public, max-age=0
+|     Last-Modified: Mon, 08 Jun 2026 07:33:12 GMT
+|     ETag: W/"124fa-19ea6265bea"
+|     Content-Type: text/html; charset=UTF-8
+|     Content-Length: 75002
+|     Vary: Accept-Encoding
+|     Date: Mon, 08 Jun 2026 07:47:44 GMT
+|     Connection: close
+|     <!--
+|     Copyright (c) 2014-2026 Bjoern Kimminich & the OWASP Juice Shop contributors.
+|     SPDX-License-Identifier: MIT
+|     <!doctype html>
+|     <html lang="en" data-beasties-container>
+|     <head>
+|     <meta charset="utf-8">
+|     <title>OWASP Juice Shop</title>
+|     <meta name="description" content="Probably the most modern and sophisticated insecure web application">
+|     <meta name="viewport" content="width=device-width, initial-scale=1">
+|     <link id="favicon" rel="icon"
+|   GetRequest: 
+|     HTTP/1.1 200 OK
+|     Access-Control-Allow-Origin: *
+|     X-Content-Type-Options: nosniff
+|     X-Frame-Options: SAMEORIGIN
+|     Feature-Policy: payment 'self'
+|     X-Recruiting: /#/jobs
+|     Accept-Ranges: bytes
+|     Cache-Control: public, max-age=0
+|     Last-Modified: Mon, 08 Jun 2026 07:33:12 GMT
+|     ETag: W/"124fa-19ea6265bea"
+|     Content-Type: text/html; charset=UTF-8
+|     Content-Length: 75002
+|     Vary: Accept-Encoding
+|     Date: Mon, 08 Jun 2026 07:47:43 GMT
+|     Connection: close
+|     <!--
+|     Copyright (c) 2014-2026 Bjoern Kimminich & the OWASP Juice Shop contributors.
+|     SPDX-License-Identifier: MIT
+|     <!doctype html>
+|     <html lang="en" data-beasties-container>
+|     <head>
+|     <meta charset="utf-8">
+|     <title>OWASP Juice Shop</title>
+|     <meta name="description" content="Probably the most modern and sophisticated insecure web application">
+|     <meta name="viewport" content="width=device-width, initial-scale=1">
+|_    <link id="favicon" rel="icon"
+8086/tcp open  http    WSGIServer 0.2 (Python 3.10.4)
+| http-title: OWASP Pygoat
+|_Requested resource was /login/
+|_http-server-header: WSGIServer/0.2 CPython/3.10.4
+8087/tcp open  http    Apache Tomcat (language: en)
+|_http-title: HTTP Status 404 \xE2\x80\x93 Not Found
+2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port3000-TCP:V=7.99%I=7%D=6/8%Time=6A2673A4%P=x86_64-pc-linux-gnu%r(Get
+SF:Request,3890,"HTTP/1\.1\x20200\x20OK\r\nAccess-Control-Allow-Origin:\x2
+SF:0\*\r\nX-Content-Type-Options:\x20nosniff\r\nX-Frame-Options:\x20SAMEOR
+SF:IGIN\r\nFeature-Policy:\x20payment\x20'self'\r\nX-Recruiting:\x20/#/job
+SF:s\r\nAccept-Ranges:\x20bytes\r\nCache-Control:\x20public,\x20max-age=0\
+SF:r\nLast-Modified:\x20Mon,\x2008\x20Jun\x202026\x2007:33:13\x20GMT\r\nET
+SF:ag:\x20W/\"124fa-19ea626621e\"\r\nContent-Type:\x20text/html;\x20charse
+SF:t=UTF-8\r\nContent-Length:\x2075002\r\nVary:\x20Accept-Encoding\r\nDate
+SF::\x20Mon,\x2008\x20Jun\x202026\x2007:47:48\x20GMT\r\nConnection:\x20clo
+SF:se\r\n\r\n<!--\n\x20\x20~\x20Copyright\x20\(c\)\x202014-2026\x20Bjoern\
+SF:x20Kimminich\x20&\x20the\x20OWASP\x20Juice\x20Shop\x20contributors\.\n\
+SF:x20\x20~\x20SPDX-License-Identifier:\x20MIT\n\x20\x20-->\n\n<!doctype\x
+SF:20html>\n<html\x20lang=\"en\"\x20data-beasties-container>\n<head>\n\x20
+SF:\x20<meta\x20charset=\"utf-8\">\n\x20\x20<title>OWASP\x20Juice\x20Shop<
+SF:/title>\n\x20\x20<meta\x20name=\"description\"\x20content=\"Probably\x2
+SF:0the\x20most\x20modern\x20and\x20sophisticated\x20insecure\x20web\x20ap
+SF:plication\">\n\x20\x20<meta\x20name=\"viewport\"\x20content=\"width=dev
+SF:ice-width,\x20initial-scale=1\">\n\x20\x20<link\x20id=\"favicon\"\x20re
+SF:l=\"icon\"\x20")%r(Help,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConne
+SF:ction:\x20close\r\n\r\n")%r(NCP,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\
+SF:r\nConnection:\x20close\r\n\r\n")%r(HTTPOptions,EA,"HTTP/1\.1\x20204\x2
+SF:0No\x20Content\r\nAccess-Control-Allow-Origin:\x20\*\r\nAccess-Control-
+SF:Allow-Methods:\x20GET,HEAD,PUT,PATCH,POST,DELETE\r\nVary:\x20Access-Con
+SF:trol-Request-Headers\r\nContent-Length:\x200\r\nDate:\x20Mon,\x2008\x20
+SF:Jun\x202026\x2007:47:48\x20GMT\r\nConnection:\x20close\r\n\r\n")%r(RTSP
+SF:Request,EA,"HTTP/1\.1\x20204\x20No\x20Content\r\nAccess-Control-Allow-O
+SF:rigin:\x20\*\r\nAccess-Control-Allow-Methods:\x20GET,HEAD,PUT,PATCH,POS
+SF:T,DELETE\r\nVary:\x20Access-Control-Request-Headers\r\nContent-Length:\
+SF:x200\r\nDate:\x20Mon,\x2008\x20Jun\x202026\x2007:47:48\x20GMT\r\nConnec
+SF:tion:\x20close\r\n\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port8084-TCP:V=7.99%I=7%D=6/8%Time=6A26739F%P=x86_64-pc-linux-gnu%r(Get
+SF:Request,3890,"HTTP/1\.1\x20200\x20OK\r\nAccess-Control-Allow-Origin:\x2
+SF:0\*\r\nX-Content-Type-Options:\x20nosniff\r\nX-Frame-Options:\x20SAMEOR
+SF:IGIN\r\nFeature-Policy:\x20payment\x20'self'\r\nX-Recruiting:\x20/#/job
+SF:s\r\nAccept-Ranges:\x20bytes\r\nCache-Control:\x20public,\x20max-age=0\
+SF:r\nLast-Modified:\x20Mon,\x2008\x20Jun\x202026\x2007:33:12\x20GMT\r\nET
+SF:ag:\x20W/\"124fa-19ea6265bea\"\r\nContent-Type:\x20text/html;\x20charse
+SF:t=UTF-8\r\nContent-Length:\x2075002\r\nVary:\x20Accept-Encoding\r\nDate
+SF::\x20Mon,\x2008\x20Jun\x202026\x2007:47:43\x20GMT\r\nConnection:\x20clo
+SF:se\r\n\r\n<!--\n\x20\x20~\x20Copyright\x20\(c\)\x202014-2026\x20Bjoern\
+SF:x20Kimminich\x20&\x20the\x20OWASP\x20Juice\x20Shop\x20contributors\.\n\
+SF:x20\x20~\x20SPDX-License-Identifier:\x20MIT\n\x20\x20-->\n\n<!doctype\x
+SF:20html>\n<html\x20lang=\"en\"\x20data-beasties-container>\n<head>\n\x20
+SF:\x20<meta\x20charset=\"utf-8\">\n\x20\x20<title>OWASP\x20Juice\x20Shop<
+SF:/title>\n\x20\x20<meta\x20name=\"description\"\x20content=\"Probably\x2
+SF:0the\x20most\x20modern\x20and\x20sophisticated\x20insecure\x20web\x20ap
+SF:plication\">\n\x20\x20<meta\x20name=\"viewport\"\x20content=\"width=dev
+SF:ice-width,\x20initial-scale=1\">\n\x20\x20<link\x20id=\"favicon\"\x20re
+SF:l=\"icon\"\x20")%r(FourOhFourRequest,3890,"HTTP/1\.1\x20200\x20OK\r\nAc
+SF:cess-Control-Allow-Origin:\x20\*\r\nX-Content-Type-Options:\x20nosniff\
+SF:r\nX-Frame-Options:\x20SAMEORIGIN\r\nFeature-Policy:\x20payment\x20'sel
+SF:f'\r\nX-Recruiting:\x20/#/jobs\r\nAccept-Ranges:\x20bytes\r\nCache-Cont
+SF:rol:\x20public,\x20max-age=0\r\nLast-Modified:\x20Mon,\x2008\x20Jun\x20
+SF:2026\x2007:33:12\x20GMT\r\nETag:\x20W/\"124fa-19ea6265bea\"\r\nContent-
+SF:Type:\x20text/html;\x20charset=UTF-8\r\nContent-Length:\x2075002\r\nVar
+SF:y:\x20Accept-Encoding\r\nDate:\x20Mon,\x2008\x20Jun\x202026\x2007:47:44
+SF:\x20GMT\r\nConnection:\x20close\r\n\r\n<!--\n\x20\x20~\x20Copyright\x20
+SF:\(c\)\x202014-2026\x20Bjoern\x20Kimminich\x20&\x20the\x20OWASP\x20Juice
+SF:\x20Shop\x20contributors\.\n\x20\x20~\x20SPDX-License-Identifier:\x20MI
+SF:T\n\x20\x20-->\n\n<!doctype\x20html>\n<html\x20lang=\"en\"\x20data-beas
+SF:ties-container>\n<head>\n\x20\x20<meta\x20charset=\"utf-8\">\n\x20\x20<
+SF:title>OWASP\x20Juice\x20Shop</title>\n\x20\x20<meta\x20name=\"descripti
+SF:on\"\x20content=\"Probably\x20the\x20most\x20modern\x20and\x20sophistic
+SF:ated\x20insecure\x20web\x20application\">\n\x20\x20<meta\x20name=\"view
+SF:port\"\x20content=\"width=device-width,\x20initial-scale=1\">\n\x20\x20
+SF:<link\x20id=\"favicon\"\x20rel=\"icon\"\x20");
+MAC Address: 00:0C:29:62:FB:03 (VMware)
+Service Info: Host: ubuntu-lab; OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Jun  8 13:17:54 2026 -- 1 IP address (1 host up) scanned in 17.19 seconds
