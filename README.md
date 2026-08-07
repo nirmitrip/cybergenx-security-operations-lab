@@ -252,7 +252,9 @@ https://nirmitrip.github.io/NirmitRES.github.io/
 
 # 🎥 Project Demonstration
 
-The complete demonstration showcases the end-to-end workflow of the Enterprise Security Operations Lab, including:
+The complete walkthrough demonstrates the entire **Attack → Detection → Investigation** lifecycle of the Enterprise Security Operations Lab.
+
+### Included in the demonstration
 
 - ✅ Infrastructure Validation
 - ✅ Network Reconnaissance
@@ -261,14 +263,41 @@ The complete demonstration showcases the end-to-end workflow of the Enterprise S
 - ✅ Apache & ModSecurity WAF Validation
 - ✅ Snort & Suricata IDS Detection
 - ✅ Wazuh SIEM Monitoring
-- ✅ Evidence Collection & Security Investigation
+- ✅ Security Investigation
+- ✅ Evidence Collection
 
-## 📺 Watch the Full Demonstration
+---
 
-**Google Drive:**  
-https://drive.google.com/file/d/1MCv4LMPNHJ8mzowQKArdPbwG0REs0HV3/view?usp=sharing
+## 📺 Watch the Complete Demonstration
 
-> **Note:** The demonstration video is hosted on Google Drive because it exceeds GitHub's 100 MB file size limit.
+<p align="center">
+
+<a href="https://drive.google.com/file/d/1MCv4LMPNHJ8mzowQKArdPbwG0REs0HV3/view?usp=sharing">
+
+<img src="screenshots/dashboard/wazuh_dashboard_overview.png" width="900">
+
+</a>
+
+</p>
+
+<p align="center">
+
+<a href="https://drive.google.com/file/d/1MCv4LMPNHJ8mzowQKArdPbwG0REs0HV3/view?usp=sharing">
+
+<img src="https://img.shields.io/badge/▶%20Watch%20Full%20Project%20Demo-Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white">
+
+</a>
+
+</p>
+
+<p align="center">
+
+<b>Click the image or button above to watch the complete demonstration.</b>
+
+</p>
+
+> **Note:** The demonstration video is hosted externally because GitHub repositories cannot store files larger than 100 MB.
+
 
 ## ⭐ Acknowledgements
 
